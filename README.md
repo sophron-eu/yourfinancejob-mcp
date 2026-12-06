@@ -6,7 +6,8 @@
 finance, trading and quant job board, plus your own application pipeline, into 47 tools that
 Claude, ChatGPT, Claude Code, Cursor or VS Code can use.
 
-Hosted and free. No API key, no Docker, no `npx`, nothing to self-host. You paste one URL into
+Hosted. EUR 2.50 a month after a free first month, free with AIC Premium; the public board
+connection is free. No API key, no Docker, no `npx`, nothing to self-host. You paste one URL into
 your MCP client, sign in once, and your assistant can search open roles, star them, move them
 through your application stages, keep notes and set reminders.
 
@@ -44,7 +45,7 @@ one field:
 | Tools | 47 |
 | Prompts | 10 |
 | Resources | 5 |
-| Price | Free, no paid tier |
+| Price | EUR 2.50 a month (VAT incl.), first month free; free with AIC Premium. `/board` is free |
 | API key | None issued or needed |
 | Rate limit | 60 calls per minute, per member |
 | Token lifetime | 30 days |
@@ -54,10 +55,11 @@ one field:
 Want to try it first? The public board needs no account and no sign-in:
 `https://mcp.yourfinancejob.com/board` gives the eight board tools (search, newest roles, role
 details, who is hiring, firms, events, lists, cities), 30 calls a minute. Everything below that
-touches your own records uses the main URL and a free account.
+touches your own records uses the main URL, a free account and the subscription.
 
 You need a free [Your Finance Job](https://yourfinancejob.com/join) account with a verified
-email. There is no key to generate: the server registers your client automatically and sends you
+email, and the subscription, started under Assistant on your
+[account page](https://yourfinancejob.com/account#assistant) (first month free). There is no key to generate: the server registers your client automatically and sends you
 to a sign-in page the first time it is used.
 
 ### Claude (web, desktop, mobile)
